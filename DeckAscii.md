@@ -1,0 +1,1 @@
+This class concerns the building of the ascii art that the user will see when they play the game.
