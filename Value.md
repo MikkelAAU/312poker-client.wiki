@@ -1,0 +1,1 @@
+This is where a card's rank is stored as an int.
