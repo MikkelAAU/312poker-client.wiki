@@ -1,0 +1,1 @@
+This class combines the value(rank) and suit of each card into one. 
