@@ -1,0 +1,1 @@
+The client connects to the already running server by specifying port and IP address. Once connected, the client prompts the user to create a username, which will then be stored in the server. 
