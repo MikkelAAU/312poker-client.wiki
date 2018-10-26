@@ -1,0 +1,1 @@
+This class assigns a suit to a card as a String.
